@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-03 04:00 UTC",
+  "updated": "2026-12-04 04:00 UTC",
   "source": "google_scholar",
   "source_label": "Google Scholar",
   "author": "Shuyang Jiang",
-  "total_citations": 606,
+  "total_citations": 609,
   "h_index": 11,
   "i10_index": 12,
   "stale": false,
@@ -41,7 +41,7 @@
     },
     "towardsomniragcomprehensiveretrievalaugmentedgenerationforlargelanguagemodelsinmedicalapplications": {
       "title": "Towards omni-rag: Comprehensive retrieval-augmented generation for large language models in medical applications",
-      "num_citations": 39,
+      "num_citations": 40,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:ufrVoPGSRksC",
       "source": "google_scholar"
     },
@@ -65,7 +65,7 @@
     },
     "taialargelanguagemodelsareoutofdistributiondatalearners": {
       "title": "Taia: Large language models are out-of-distribution data learners",
-      "num_citations": 17,
+      "num_citations": 18,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:W7OEmFMy1HYC",
       "source": "google_scholar"
     },
@@ -113,7 +113,7 @@
     },
     "selfevolveacodeevolutionframeworkvialargelanguagemodels": {
       "title": "Selfevolve: A code evolution framework via large language models",
-      "num_citations": 136,
+      "num_citations": 137,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:d1gkVwhDpl0C",
       "source": "google_scholar"
     },
