@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-05 16:59 UTC",
+  "updated": "2026-12-07 04:00 UTC",
   "source": "google_scholar",
   "source_label": "Google Scholar",
   "author": "Shuyang Jiang",
-  "total_citations": 611,
+  "total_citations": 615,
   "h_index": 11,
   "i10_index": 12,
   "stale": false,
@@ -35,7 +35,7 @@
     },
     "ehrr1areasoningenhancedfoundationallanguagemodelforelectronichealthrecordanalysis": {
       "title": "Ehr-r1: A reasoning-enhanced foundational language model for electronic health record analysis",
-      "num_citations": 35,
+      "num_citations": 36,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:0EnyYjriUFMC",
       "source": "google_scholar"
     },
@@ -47,7 +47,7 @@
     },
     "reflectooltowardsreflectionawaretoolaugmentedclinicalagents": {
       "title": "Reflectool: Towards reflection-aware tool-augmented clinical agents",
-      "num_citations": 40,
+      "num_citations": 41,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:eQOLeE2rZwMC",
       "source": "google_scholar"
     },
@@ -59,7 +59,7 @@
     },
     "medstowardsmedicalslowthinkingwithselfevolvedsoftdualsidedprocesssupervision": {
       "title": "MedS: Towards Medical Slow Thinking with Self-Evolved Soft Dual-sided Process Supervision",
-      "num_citations": 53,
+      "num_citations": 54,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:_FxGoFyzp5QC",
       "source": "google_scholar"
     },
@@ -125,7 +125,7 @@
     },
     "efficient3ddeeplidarodometry": {
       "title": "Efficient 3d deep lidar odometry",
-      "num_citations": 105,
+      "num_citations": 106,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:u5HHmVD_uO8C",
       "source": "google_scholar"
     },
