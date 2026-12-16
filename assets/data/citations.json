@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15 04:00 UTC",
+  "updated": "2026-12-16 04:00 UTC",
   "source": "google_scholar",
   "source_label": "Google Scholar",
   "author": "Shuyang Jiang",
-  "total_citations": 618,
+  "total_citations": 619,
   "h_index": 11,
   "i10_index": 12,
   "stale": false,
@@ -107,7 +107,7 @@
     },
     "cabcomprehensiveattentionbenchmarkingonlongsequencemodeling": {
       "title": "Cab: Comprehensive attention benchmarking on long sequence modeling",
-      "num_citations": 13,
+      "num_citations": 14,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:9yKSN-GCB0IC",
       "source": "google_scholar"
     },
