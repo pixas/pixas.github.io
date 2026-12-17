@@ -165,9 +165,9 @@
           />
           <div class="figure-caption">
             <strong>Figure 1. FORGE turns reasoning impasses into learning signals and stronger unassisted performance.</strong>
-            <strong>(a)</strong> A real failed rollout on a cookie-passing problem exposes an intermediate subgoal that unlocks \(1/16\) correct guided attempts on a \(0/16\) problem.
-            <strong>(b)</strong> Source-blinded audit reveals extractable bottlenecks in <strong>89.1%</strong> of failed prefixes (71.6% midway impasses); during training, guided unlocking more than doubles and <strong>69.2%</strong> (2,432/3,513) of Epoch-1 all-incorrect problems are solved unassisted by Epoch 3.
-            <strong>(c)</strong> Downstream validation trajectory on BeyondAIME, scaled Pass@1 &amp; Pass@32, and consistent accuracy gains across every response-length regime up to 80K tokens.
+            <strong>(a)</strong> On a cookie-passing problem, the model understands a single transfer but struggles with multiple hops. A subgoal drawn from the failed attempt raises the number of correct solutions from 0 to 1 in 16 attempts.
+            <strong>(b)</strong> A blind audit of 250 failed prefixes found an extractable reasoning impasse in <strong>89.1%</strong> of cases. Auditors rated <strong>74.4%</strong> of the scored subgoals from those impasses as constructive. Of the problems with no correct answers in 16 attempts in Epoch 1, FORGE solved <strong>69.2%</strong> without hints by Epoch 3.
+            <strong>(c)</strong> The plots compare BeyondAIME performance at 350 steps, Pass@1 and Pass@32 across seven benchmarks at 500 steps, and Pass@1 gains by response length.
           </div>
         </div>
 
