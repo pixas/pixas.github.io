@@ -4,6 +4,23 @@
 # the Google Scholar profile. Wrap your own name in <strong class='me'>.
 
 highlight:
+  - title: "Forging Obstacles into Reasoning via Guided Exploration"
+    authors: "<strong class='me'>Shuyang Jiang</strong><sup>*</sup>, Wei Liu<sup>*</sup>, Peixian Chen, Weibo Gu, Xing Sun, Qiang Lin, Ya Zhang, Yanfeng Wang, Yu Wang <small>(* equal contribution)</small>"
+    venue: "arXiv"
+    year: 2026
+    tags: ["Preprint"]
+    image: "/FORGE/assets/method_overview_loop_v2.png"
+    image_alt: "FORGE training loop from failed attempts to guided retries"
+    links:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2612.27975"
+      - label: "PDF"
+        url: "https://arxiv.org/pdf/2612.27975"
+      - label: "Project"
+        url: "/FORGE/"
+      - label: "BibTeX"
+        url: "/FORGE/#citation"
+
   - title: "Overthinking Reduction with Decoupled Rewards and Curriculum Data Scheduling"
     authors: "<strong class='me'>Shuyang Jiang</strong>, Yusheng Liao, Ya Zhang, Yanfeng Wang, Yu Wang"
     venue: "ICLR"

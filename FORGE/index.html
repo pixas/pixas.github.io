@@ -5,6 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FORGE — Forging Obstacles into Reasoning via Guided Exploration</title>
   <meta name="description" content="FORGE: A single-policy self-guided reinforcement learning paradigm that turns all-incorrect reasoning problems into learning signals without reference solutions or answer leakage." />
+  <meta name="citation_title" content="Forging Obstacles into Reasoning via Guided Exploration" />
+  <meta name="citation_author" content="Shuyang Jiang" />
+  <meta name="citation_author" content="Wei Liu" />
+  <meta name="citation_author" content="Peixian Chen" />
+  <meta name="citation_author" content="Weibo Gu" />
+  <meta name="citation_author" content="Xing Sun" />
+  <meta name="citation_author" content="Qiang Lin" />
+  <meta name="citation_author" content="Ya Zhang" />
+  <meta name="citation_author" content="Yanfeng Wang" />
+  <meta name="citation_author" content="Yu Wang" />
+  <meta name="citation_publication_date" content="2026/12/17" />
+  <meta name="citation_arxiv_id" content="2612.27975" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.27975" />
+  <meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2612.27975" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -44,7 +58,7 @@
       <div class="container hero-content">
         <div class="hero-badge">
           <span class="badge-dot"></span>
-          <span>Technical Report &middot; Self-Guided Reinforcement Learning for Mathematical Reasoning</span>
+          <span><a href="https://arxiv.org/abs/2612.27975" target="_blank" rel="noopener">arXiv:2612.27975</a> &middot; Self-Guided Reinforcement Learning for Mathematical Reasoning</span>
         </div>
 
         <h1 class="hero-title">
@@ -59,7 +73,7 @@
         <!-- Authors -->
         <div class="authors-block">
           <div class="authors-list">
-            <span>Shuyang Jiang<sup>1,2,*</sup></span>
+            <span>Shuyang Jiang<sup>1,*</sup></span>
             <span>Wei Liu<sup>2,*</sup></span>
             <span>Peixian Chen<sup>2</sup></span>
             <span>Weibo Gu<sup>2</sup></span>
@@ -85,7 +99,7 @@
 
         <!-- Action Pills -->
         <div class="action-bar">
-          <a class="btn btn-primary" href="./assets/FORGE_paper.pdf" target="_blank" rel="noopener">
+          <a class="btn btn-primary" href="https://arxiv.org/pdf/2612.27975" target="_blank" rel="noopener">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
             Paper PDF
           </a>
@@ -862,13 +876,17 @@ print(tokenizer.decode(out[0][inputs.input_ids.shape[1]:], skip_special_tokens=T
         </div>
         <div class="bibtex-card">
           <div class="bibtex-head">
-            <span>If you find FORGE useful in your research, please cite our technical report:</span>
+            <span>If you use FORGE, please cite <a href="https://arxiv.org/abs/2612.27975" target="_blank" rel="noopener">our paper</a>.</span>
             <button class="copy-btn" id="copyBibtexBtn" type="button">Copy BibTeX</button>
           </div>
-          <pre class="bibtex-pre" id="bibtexText"><code>@article{jiang2026forge,
-  title   = {FORGE: Forging Obstacles into Reasoning via Guided Exploration},
-  author  = {Jiang, Shuyang and Liu, Wei and Chen, Peixian and Gu, Weibo and Sun, Xing and Lin, Qiang and Zhang, Ya and Wang, Yanfeng and Wang, Yu},
-  year    = {2026}
+          <pre class="bibtex-pre" id="bibtexText"><code>@misc{jiang2026forgingobstaclesreasoningguided,
+  title={Forging Obstacles into Reasoning via Guided Exploration},
+  author={Shuyang Jiang and Wei Liu and Peixian Chen and Weibo Gu and Xing Sun and Qiang Lin and Ya Zhang and Yanfeng Wang and Yu Wang},
+  year={2026},
+  eprint={2612.27975},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  url={https://arxiv.org/abs/2612.27975},
 }</code></pre>
         </div>
       </div>
@@ -881,7 +899,7 @@ print(tokenizer.decode(out[0][inputs.input_ids.shape[1]:], skip_special_tokens=T
         <strong>FORGE</strong> &middot; Fudan University &middot; Tencent Youtu Lab &middot; Shanghai Jiao Tong University
       </div>
       <div class="footer-links">
-        <a href="./assets/FORGE_paper.pdf" target="_blank" rel="noopener">Paper</a>
+        <a href="https://arxiv.org/abs/2612.27975" target="_blank" rel="noopener">arXiv</a>
         <a href="https://github.com/pixas/FORGE" target="_blank" rel="noopener">GitHub</a>
         <a href="https://huggingface.co/pixas/FORGE-4B" target="_blank" rel="noopener">FORGE-4B</a>
         <a href="https://huggingface.co/datasets/pixas/FORGE-Math-RL" target="_blank" rel="noopener">Dataset</a>
