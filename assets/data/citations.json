@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23 04:00 UTC",
+  "updated": "2026-12-25 04:00 UTC",
   "source": "google_scholar",
   "source_label": "Google Scholar",
   "author": "Shuyang Jiang",
-  "total_citations": 623,
+  "total_citations": 624,
   "h_index": 12,
   "i10_index": 12,
   "stale": false,
@@ -59,7 +59,7 @@
     },
     "medstowardsmedicalslowthinkingwithselfevolvedsoftdualsidedprocesssupervision": {
       "title": "MedS: Towards Medical Slow Thinking with Self-Evolved Soft Dual-sided Process Supervision",
-      "num_citations": 55,
+      "num_citations": 56,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:_FxGoFyzp5QC",
       "source": "google_scholar"
     },
