@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25 04:00 UTC",
+  "updated": "2026-12-30 16:23 UTC",
   "source": "google_scholar",
   "source_label": "Google Scholar",
   "author": "Shuyang Jiang",
-  "total_citations": 624,
+  "total_citations": 625,
   "h_index": 12,
   "i10_index": 12,
   "stale": false,
@@ -83,7 +83,7 @@
     },
     "mingmoeenhancingmedicalmultitasklearninginlargelanguagemodelswithsparsemixtureoflowrankadapterexperts": {
       "title": "MING-MOE: Enhancing medical multi-task learning in large language models with sparse mixture of low-rank adapter experts",
-      "num_citations": 29,
+      "num_citations": 30,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:Y0pCki6q_DkC",
       "source": "google_scholar"
     },
