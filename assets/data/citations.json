@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-30 16:23 UTC",
+  "updated": "2027-01-01 16:31 UTC",
   "source": "google_scholar",
   "source_label": "Google Scholar",
   "author": "Shuyang Jiang",
-  "total_citations": 625,
+  "total_citations": 624,
   "h_index": 12,
   "i10_index": 12,
   "stale": false,
@@ -47,7 +47,7 @@
     },
     "reflectooltowardsreflectionawaretoolaugmentedclinicalagents": {
       "title": "Reflectool: Towards reflection-aware tool-augmented clinical agents",
-      "num_citations": 43,
+      "num_citations": 42,
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=slwTiOUAAAAJ&hl=en&citation_for_view=slwTiOUAAAAJ:eQOLeE2rZwMC",
       "source": "google_scholar"
     },
